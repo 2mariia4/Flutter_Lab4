@@ -1,17 +1,37 @@
-# flutter_lab4_app
+# Лабораторная работа №4-5 Flutter: структура UI и компонентный подход
 
-A new Flutter project.
+#### ФИО: Трафимова Мария Алексеевна
+#### Группа: ИСП-242
 
-## Getting Started
+### Что изучили
+Создание локального репозитория, настройка .gitignore для исключения системных файлов и папок. Построение интерфейса с помощью вложенных друг в друга виджетов. Работа с BoxDecoration и LinearGradient для красивого фона и настройка стилей текста через TextStyle.
 
-This project is a starting point for a Flutter application.
+### Скриншот приложения
+![Финальное приложение] (img/step6_trafimova.png)
 
-A few resources to get you started if this is your first Flutter project:
+### Ссылка на репозиторий
+https://github.com/2mariia4/Flutter_Lab4.git
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Запуск
+1. Клонировать репозиторий:
+`git clone https://github.com/2mariia4/Flutter_Lab4.git`
+2. Перейти в папку проекта:
+`cd Flutter_Lab4`
+3. Загрузить зависимости
+`flutter pub get`
+4. Запустить приложение
+`flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Ответы на вопросы
+**1. Зачем выносить виджеты в отдельные файлы? Что изменится если держать всё в main.dart?**
+Чтобы код не превращался в огромную кашу в main.dart. В отдельных файлах проще искать нужный код, удобнее читать
+
+**2. Что такое BuildContext? Почему метод build() принимает его как параметр?**
+BuildContext управляет древом как навигатор. Build() принимает его чтобы виджет мог узнать своё окружение
+
+**3. Чем StatelessWidget отличается от StatefulWidget? Приведите пример когда нужен каждый из них.**
+Stateless - не меняется
+Stateful - может меняться
+
+**4. Почему Random() создаётся на уровне файла, а не внутри rollDice()?**
+Чтобы не создавать новый объект при каждом клике. Если создать Random() в функции при нажатии генератор может выдать одинаковые числа
